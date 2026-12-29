@@ -209,7 +209,7 @@ TOOLS_SCHEMA = [
         "type": "function",
         "function": {
             "name": "update_memory",
-            "description": "Cập nhật bộ nhớ về user. Khi đổi tên: lưu add='Sensei nickname: <tên>' hoặc 'Aru nickname: <tên>', xóa tên cũ ở remove trong cùng lượt. Khi user nói rõ mình là Sensei hoặc KHÔNG phải Sensei: thêm add='Sensei confirmed: true' hoặc 'Sensei confirmed: false' và luôn thêm 'Sensei confirmed:' vào remove để thay marker cũ. Khi user TỰ NÓI RÕ giới tính của mình: gọi ngay với add='Giới tính: Nam' hoặc 'Giới tính: Nữ'; nếu user nói không rõ/không muốn lưu thì remove='Giới tính:'. TUYỆT ĐỐI không suy giới tính từ tên, ngoại hình, cách viết hay lore nhân vật khác.",
+            "description": "Cập nhật bộ nhớ về user. Khi đổi tên: lưu add='Sensei nickname: <tên>' hoặc 'Aru nickname: <tên>'; xóa nickname cũ bằng remove='Sensei nickname:' (hoặc 'Aru nickname:'), TUYỆT ĐỐI không remove='Sensei' trần vì sẽ xóa cả 'Sensei confirmed'/memory khác. Khi user yêu cầu đổi độ dài phản hồi (ngắn hơn/dài hơn/số câu/số dòng, kể cả 'từ giờ/luôn/mặc định'): gọi ngay trong cùng lượt với add='Response length: <yêu cầu>' kể cả khi câu trả lời rất ngắn. Khi user nói rõ mình là Sensei hoặc KHÔNG phải Sensei: thêm add='Sensei confirmed: true' hoặc 'Sensei confirmed: false' và luôn thêm 'Sensei confirmed:' vào remove để thay marker cũ. Khi user TỰ NÓI RÕ giới tính của mình: gọi ngay với add='Giới tính: Nam' hoặc 'Giới tính: Nữ' (viết đúng chính tả 'Giới tính'); nếu user nói không rõ/không muốn lưu thì remove='Giới tính:'. TUYỆT ĐỐI không suy giới tính từ tên, ngoại hình, cách viết hay lore nhân vật khác.",
             "parameters": {
                 "type": "object",
                 "properties": {

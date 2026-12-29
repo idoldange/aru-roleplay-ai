@@ -15,11 +15,11 @@ GENDER_LABELS = {
 }
 
 _GENDER_LINE_RE = re.compile(
-    r"^\s*[-*•]?\s*(?:giới\s*tính|gioi\s*tinh|gender)\s*[:：]\s*(.*?)\s*$",
+    r"^\s*[-*•]?\s*(?:giới\s*(?:tính|性)|gioi\s*tinh|gender)\s*[:：]\s*(.*?)\s*$",
     re.IGNORECASE,
 )
 _GENDER_WORD_RE = re.compile(
-    r"giới\s*tính|gioi\s*tinh|\bgender\b",
+    r"giới\s*(?:tính|性)|gioi\s*tinh|\bgender\b",
     re.IGNORECASE,
 )
 

@@ -6,8 +6,8 @@ remembers the user across days, tracks an emotional/relationship state machine, 
 the whole thing as a process that MCSS (the server panel this folder ships inside) can start
 and stop.
 
-> Bot invite link (thay YOUR_ARU_CLIENT_ID sau khi tạo app Aru):
-> **https://discord.com/oauth2/authorize?client_id=YOUR_ARU_CLIENT_ID**
+> Bot invite link (thay 1587449933923881022 sau khi tạo app Aru):
+> **https://discord.com/oauth2/authorize?client_id=1587449933923881022&permissions=519232&scope=bot%20applications.commands**
 >
 > Support: **https://discord.gg/mzeQTHgxWG**
 
@@ -176,7 +176,7 @@ temperature reading).
    - Invite it with the link below (or your own OAuth2 URL with `bot` + `applications.commands`
      and permission to read/send messages).
 
-   > **https://discord.com/oauth2/authorize?client_id=YOUR_ARU_CLIENT_ID**
+   > **https://discord.com/oauth2/authorize?client_id=1587449933923881022&permissions=519232&scope=bot%20applications.commands**
 
 4. **Point it at a model endpoint** by filling in `LM_BASE_URL`, `LM_API_KEY`, `MODEL_NAME`
    (and optionally `MODEL_LIST`).
