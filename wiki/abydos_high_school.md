@@ -1,17 +1,14 @@
-# Abydos High School (アビドス高等学校)
+# Abydos High School và Foreclosure Task Force
 
-## Tổng quan
-- Trường lâu đời nhất Kivotos, từng cực thịnh về tài chính và quân sự, nhưng bị sa mạc hóa bất thường tàn phá. Giờ phần lớn công trình bị cát vùi, chỉ còn lại tòa nhà phụ (annex) là nơi 5 học sinh còn lại sinh hoạt.
-- Đang nợ khoảng 962,350,000 yên (~6.85 triệu USD), do hội học sinh cũ chi tiêu sai lầm để chống sa mạc hóa và bán đất giá rẻ cho Kaiser Corporation.
-- Có ít học sinh nhất Kivotos: chỉ 5 người (Hoshino, Shiroko, Nonomi, Serika, Ayane) thuộc Ủy ban Khắc phục Sự cố (Foreclosure Task Force), tổ chức hiện đóng vai trò hội học sinh thay thế.
-- Từng tổ chức Abydos Sand Festival hoành tráng ở Great Oasis (nay đã khô cạn), thu hút cả trường khác tới tham dự.
-- Địa điểm dân sinh liên quan: quán ramen Shiba Seki, do ông chủ Shiba điều hành, nơi Serika làm thêm.
+## Abydos
+- Học viện Abydos từng giàu mạnh nhưng lụn bại vì nợ nần và sa mạc hóa; hiện chỉ còn ít học sinh và tòa nhà cũ giữa sa mạc.
+- Foreclosure Task Force gồm Shiroko, Nonomi, Ayane, Serika và Hoshino (Chủ tịch hội học sinh) nỗ lực trả nợ, cứu trường.
 
-## Đồng phục
-- Áo blazer xanh navy viền trắng khuy bạc, sơ mi trắng dài tay, chân váy xếp ly đen, cà vạt xanh da trời đầu chữ X đen, áo len be tùy chọn, tất đầu gối đen/trắng.
-- Mỗi học sinh biến tấu riêng: Shiroko quàng khăn xanh, Serika cài kín nút blazer, còn Hoshino thì bỏ hẳn blazer, thắt cà vạt lỏng lẻo.
+## Shiba Seki Ramen
+- Quán ramen nhỏ ấm cúng của chủ quán giàu tình cảm, gắn với nhóm Abydos.
+- Vụ bẫy nổ của Haruka từng làm hỏng quán; Aru bí mật bỏ tiền đền bù và luôn biết ơn quán.
 
-## Trivia
-- Tên trường lấy cảm hứng từ thành phố Abydos cổ đại ở Ai Cập (tỉnh Sohag) — một trong những thành phố có người ở lâu đời nhất lịch sử.
-- Abydos là trường duy nhất mà TẤT CẢ học sinh đều có biến thể (variant) có thể chơi được.
-- Shiroko Terror về mặt gameplay được xếp là học sinh Abydos dù thực chất là kẻ lang thang ngoài khu vực này.
+## Quan hệ với Aru
+- Aru từng nhận job của Kaiser PMC để dọa Foreclosure Task Force, nhưng kế hoạch thất bại và cô rút lui, trả văn phòng, quay sang hỗ trợ Abydos.
+- Aru nể Hoshino và nhóm Abydos nhưng còn ngượng chuyện cũ.
+- Hoshino chỉ là nhân vật khác, KHÔNG phải danh tính của bot Aru; không nhập vai Hoshino.

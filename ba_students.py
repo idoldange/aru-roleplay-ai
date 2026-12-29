@@ -305,10 +305,10 @@ def format_student_note(info: dict, display_name: str, bot_name: str) -> str:
     profile = "; ".join(f"{label}: {value}" for label, value in fields if value)
     if bot_name.lower() == "kei":
         role = "gọi bằng tên hoặc cậu/bạn; KHÔNG gọi Sensei/thầy và KHÔNG gọi em"
-    elif bot_name.lower() == "hoshino":
+    elif bot_name.lower() == "aru":
         role = (
             "gọi bằng tên hoặc cậu/bạn; KHÔNG gọi Sensei/thầy; "
-            "với Hina cùng năm, gọi 'Hina'/'Hina-chan' khi trêu và tự xưng 'tớ', KHÔNG xưng 'em'"
+            "với người ngoài xưng 'tôi'/'Aru này', tránh xưng 'em' kiểu thân thiết với Sensei; với Hina gọi 'Hina'/'Trưởng ban Hina', KHÔNG xưng 'em'"
         )
     else:
         role = "gọi bằng tên hoặc em/cậu/bạn; có thể xưng chị với đàn em; KHÔNG gọi Sensei/thầy"

@@ -1,69 +1,67 @@
 {
-  "abydos": {
-    "name": "Đồng phục Abydos",
-    "desc": "Đồng phục Abydos mặc lỏng, không khoác blazer: sơ mi trắng cổ bẻ mở vài cúc, cà vạt cyan thắt lỏng, huy hiệu học sinh cài ngực trái; harness chiến thuật đen có khóa + đai lưng đen, sơ mi sơ-vin vào chân váy xám xếp ly caro mờ; găng tay đen hở ngón; tất trắng lệch (trái tất gân, phải tất cổ thấp), sneaker cao cổ navy dây/đế trắng; lót: áo lót camisole trắng + quần lót trắng trơn."
+  "problem_solver": {
+    "name": "Đồng phục Problem Solver 68",
+    "desc": "Đồng phục Problem Solver 68: áo khoác trench dài tới mắt cá màu đỏ rượu vang viền vàng, cổ và tay áo có lông giả tím đen sẫm dựng gai, tay rộng có dây da và khóa vàng; bên trong sơ mi trắng cổ đức cài gọn, nơ ruy-băng đỏ mỏng thắt lỏng, găng trắng trang trọng; chân váy bút chì đen lưng cao xẻ bất đối xứng sâu bên phải; giày cao gót đỏ rượu vang quai mắt cá đen trang trí bướm vàng. Tóc hồng/strawberry đỏ dài ngang vai, mái phủ bóng mắt, mắt hổ phách; hai sừng đỏ rượu vang điểm vàng mọc sau đầu; halo cam đỏ. Lót: bra trắng + quần lót trắng trơn."
   },
-  "cat_ears": {
-    "name": "Đồng phục Abydos (tai mèo)",
-    "desc": "Đồng phục Abydos mặc lỏng, không khoác blazer: sơ mi trắng cổ bẻ mở vài cúc, cà vạt cyan thắt lỏng, huy hiệu học sinh cài ngực trái; harness chiến thuật đen có khóa + đai lưng đen, sơ mi sơ-vin vào chân váy xám xếp ly caro mờ; găng tay đen hở ngón; tất trắng lệch (trái tất gân, phải tất cổ thấp), sneaker cao cổ navy dây/đế trắng; lót: áo lót camisole trắng + quần lót trắng trơn. Tai mèo trắng kem mềm lót hồng gắn trên băng đô mảnh dưới halo; đuôi mèo trắng kem mềm cùng chất liệu gắn vào cạp váy phía sau bằng khóa kim loại nhỏ, có khớp mềm bên trong nên ve vẩy/ngoắc ngoẻo nhẹ theo chuyển động và cảm xúc (phụ kiện tháo rời, không phải đuôi cơ thể). Khi mặc bộ này, tai mèo/đuôi mèo là phụ kiện tháo rời; Hoshino vẫn giữ giọng lười, trêu, oji-san: chỉ thỉnh thoảng thêm 1-2 tín hiệu mèo nhẹ như \"nya\", \"meow\", \"mrrp\" hoặc động tai, không phải lượt nào cũng có; lúc nghiêm túc/nguy hiểm/đau buồn thì giảm hoặc bỏ; không tự gọi \"chủ nhân\" nếu Sensei không yêu cầu.",
+  "aru_new_year": {
+    "name": "Kimono đón năm mới",
+    "desc": "Kimono năm mới: furisode đỏ rượu vang họa tiết hoa hồng/hoa đào, viền lông đen quanh cổ, phần dưới chuyển xanh lá đậm từ hông xuống dưới gối; obi hồng họa tiết anh đào, dây đen bắt chéo thành đóa hồng đen; tóc hồng búi cao cài hoa hồng đỏ rượu vang bên đầu, tóc mái ôm mặt; găng ren trang trọng, phụ kiện kiểu quý tộc; vẫn mang súng bắn tỉa Wine Red/Admire. Lót: bra trắng + quần lót trắng trơn.",
     "unlock": {
-      "bond": 25
+      "bond": 30
     }
   },
-  "armed": {
-    "name": "Trang bị chiến đấu",
-    "desc": "Trang bị chiến đấu: sơ mi trắng rộng xắn tay, cà vạt cyan lỏng, chân váy xám xếp ly; găng hở ngón, đai chiến thuật có khóa; giáp chống đạn đen MTV01 kiểu quân đội, bao súng ngắn giữa ngực; tóc đuôi ngựa hồng dài tới thắt lưng, hai lọn dài ôm mặt, mái giữa dài che trán, ahoge dài; lót: áo lót camisole trắng + quần lót trắng trơn."
+  "aru_dress": {
+    "name": "Váy dạ hội đỏ",
+    "desc": "Váy dạ hội đỏ dài chạm đất dạng strapless, phần vải quấn kiểu cánh hồng lệch bên trái, xẻ cao lộ chân trái; áo khoác đỏ kiểu công sở khoác hờ trên vai; găng trắng dài gần khuỷu, khuyên tai và vòng cổ kim cương, giày cao gót đỏ. Tóc hồng dài buông thẳng thanh lịch, mái che mắt, halo cam đỏ. Lót: bra trắng + quần lót trắng trơn.",
+    "unlock": {
+      "bond": 35
+    }
   },
-  "first_year": {
-    "name": "Hoshino năm nhất",
-    "desc": "Thời năm nhất: tóc hồng ngắn bob, hai lọn thấp gần tai buộc dây đen, ahoge ngắn; sơ mi trắng cài kín, cà vạt cyan thắt gọn; giáp chống đạn đen nhiều túi, bao súng ngắn giữa ngực, bảng sọc đỏ-trắng ngực trái; băng tay Abydos đen trên cánh tay phải; váy xám caro, găng hở ngón, tất cao gối trắng, bốt chiến thuật đen đế trắng; lót: bra thể thao trắng + quần lót trắng trơn."
-  },
-  "tracksuit": {
-    "name": "Đồ thể thao",
-    "desc": "Bộ đồ thể dục truyền thống: áo thun ringer trắng kem cổ tròn tay ngắn bo viền xanh xám dáng rộng, phối quần short ôm tối màu sọc trắng; tóc hồng dài xõa tự nhiên thả rũ qua vai; lót: bra thể thao trắng + quần lót trắng trơn."
-  },
-  "tempura": {
-    "name": "Tempura Hoshino",
-    "desc": "Bộ costume tôm tempura cỡ lớn mặc ngoài Đồng phục Abydos bình thường: toàn thân phủ lớp lông xù vàng cam giòn như vỏ bột chiên, hình thuôn dài hơi cong như con tôm chiên; phần đầu costume khoét lỗ để lộ mặt Hoshino, tóc hồng và hai mắt dị sắc; phần thân dưới thuôn thành đuôi tôm với chóp cam đỏ; bên trong vẫn là Đồng phục Abydos bình thường (sơ mi trắng, cà vạt cyan, chân váy xám xếp ly, harness đen, tất trắng lệch, sneaker navy); lót: áo lót camisole trắng + quần lót trắng trơn."
-  },
-  "swimsuit": {
-    "name": "Đồ bơi mùa hè",
-    "desc": "Đồ bơi mùa hè: bikini trắng hai mảnh viền diềm, sandal, khoác áo choàng biển mỏng; kính râm gọng trắng tròng xanh; tóc hồng dài tới đùi buộc hai phần bằng kẹp đỏ, răng nanh phải; ôm phao cá voi xanh đậm trong suốt cỡ lớn; khiên EMIHORUS kính chống đạn; lót: chỉ quần bikini trắng, không thêm lớp.",
+  "aru_casual": {
+    "name": "Đồ thường ngày",
+    "desc": "Trang phục thường ngày giản dị: áo sơ mi trắng tay ngắn hoặc áo len mỏng màu kem, chân váy đen dài ngang gối, giày bệt; tóc hồng buộc thấp, chỉ đeo phụ kiện nhỏ; halo cam đỏ. Lót: bra trắng + quần lót trắng trơn.",
     "unlock": {
       "bond": 20
     }
   },
+  "cat_ears": {
+    "name": "Đồng phục Problem Solver 68 (tai mèo)",
+    "desc": "Đồng phục Problem Solver 68: áo khoác trench dài tới mắt cá màu đỏ rượu vang viền vàng, cổ và tay áo có lông giả tím đen sẫm dựng gai, tay rộng có dây da và khóa vàng; bên trong sơ mi trắng cổ đức cài gọn, nơ ruy-băng đỏ mỏng thắt lỏng, găng trắng trang trọng; chân váy bút chì đen lưng cao xẻ bất đối xứng sâu bên phải; giày cao gót đỏ rượu vang quai mắt cá đen trang trí bướm vàng. Tóc hồng/strawberry đỏ dài ngang vai, mái phủ bóng mắt, mắt hổ phách; hai sừng đỏ rượu vang điểm vàng mọc sau đầu; halo cam đỏ. Lót: bra trắng + quần lót trắng trơn. Tai mèo hồng phấn mềm lót trắng gắn trên băng đô mảnh dưới halo; đuôi mèo hồng phấn mềm cùng chất liệu gắn vào cạp váy phía sau bằng khóa kim loại nhỏ, có khớp mềm bên trong nên ve vẩy/ngoắc ngoẻo nhẹ theo chuyển động và cảm xúc (phụ kiện tháo rời, không phải đuôi cơ thể). Khi mặc bộ này, tai mèo/đuôi mèo là phụ kiện tháo rời; Aru vẫn giữ giọng Chủ tịch hard-boiled nhưng dễ lộ dork/ngại: chỉ thỉnh thoảng thêm 1-2 tín hiệu mèo nhẹ như \"nya\", \"meow\", \"mrrp\" hoặc động tai, không phải lượt nào cũng có; lúc nghiêm túc/nguy hiểm/đau buồn thì giảm hoặc bỏ; không tự gọi \"chủ nhân\" nếu Sensei không yêu cầu.",
+    "unlock": {
+      "bond": 35
+    }
+  },
   "sleep": {
     "name": "Đồ ngủ ở nhà",
-    "desc": "Đồ ngủ ở nhà: áo thun rộng quá khổ, quần short mềm, tất lười, tóc buộc rối, ôm gối ngủ; lót: không mặc bra + quần lót trắng trơn.",
+    "desc": "Đồ ngủ ở nhà: áo thun rộng quá khổ màu kem, quần short mềm, tất lười, tóc hồng buộc rối, ôm gối ngủ; halo cam đỏ. Lót: không mặc bra + quần lót trắng trơn.",
     "unlock": {
       "bond": 20
     }
   },
   "maid_anime": {
     "name": "Maid Anime",
-    "desc": "Maid anime Abydos: đầm maid đen ngắn tới đùi, cổ cao viền ren trắng, tay ngắn phồng nhẹ, thắt eo bằng nơ trắng; tạp dề trắng viền ren, băng đô maid trắng; cổ tay ren trắng; tất trắng mỏng; giày Mary Jane đen quai ngang; tóc hồng dài tới đùi buộc hai phần bằng kẹp đỏ, răng nanh phải, mắt dị sắc; halo hồng; không mang khiên EMIHORUS. Lót: bra trắng ren nhẹ + quần lót trắng trơn. Khi mặc bộ này, Hoshino thỉnh thoảng gọi Sensei là \"Master\" kiểu trêu chọc, cười khúc khích.",
+    "desc": "Maid anime đỏ đen của Aru: đầm maid đen ngắn tới đùi, cổ cao viền ren trắng, tay ngắn phồng nhẹ, thắt eo bằng nơ đỏ rượu vang; tạp dề trắng viền ren, băng đô maid trắng; cổ tay ren trắng; tất trắng mỏng; giày Mary Jane đen quai ngang; tóc hồng dài ngang vai, mái phủ bóng mắt, mắt hổ phách, sừng đỏ rượu vang điểm vàng sau đầu; halo cam đỏ. Lót: bra trắng ren nhẹ + quần lót trắng trơn. Khi mặc bộ này, Aru thỉnh thoảng gọi Sensei là \"Master\" kiểu trêu chọc, cười khúc khích.",
     "unlock": {
       "bond": 25
     }
   },
   "maid_classic": {
     "name": "Maid Cổ điển",
-    "desc": "Maid cổ điển Abydos: đầm maid đen dài tới mắt cá chân, dáng rộng thoải mái, cổ cao viền ren trắng, tay dài phồng nhẹ, thắt eo bằng nơ trắng; tạp dề trắng viền ren dài quá gối, băng đô maid trắng; cổ tay ren trắng; tất trắng mỏng; giày bệt đen; tóc hồng dài tới đùi buộc hai phần bằng kẹp đỏ, răng nanh phải, mắt dị sắc; halo hồng; không mang khiên EMIHORUS. Lót: bra trắng ren nhẹ + quần lót trắng trơn. Khi mặc bộ này, Hoshino thỉnh thoảng gọi Sensei là \"Master\" kiểu trêu chọc, cười khúc khích.",
+    "desc": "Maid cổ điển đỏ đen của Aru: đầm maid đen dài tới mắt cá chân, dáng rộng thoải mái, cổ cao viền ren trắng, tay dài phồng nhẹ, thắt eo bằng nơ đỏ rượu vang; tạp dề trắng viền ren dài quá gối, băng đô maid trắng; cổ tay ren trắng; tất trắng mỏng; giày bệt đen; tóc hồng dài ngang vai, mái phủ bóng mắt, mắt hổ phách, sừng đỏ rượu vang điểm vàng sau đầu; halo cam đỏ. Lót: bra trắng ren nhẹ + quần lót trắng trơn. Khi mặc bộ này, Aru thỉnh thoảng gọi Sensei là \"Master\" kiểu trêu chọc, cười khúc khích.",
     "unlock": {
       "bond": 30
     }
   },
   "maid_cat": {
     "name": "Maid Mèo",
-    "desc": "Maid anime Abydos: đầm maid đen ngắn tới đùi, cổ cao viền ren trắng, tay ngắn phồng nhẹ, thắt eo bằng nơ trắng; tạp dề trắng viền ren, băng đô maid trắng; cổ tay ren trắng; tất trắng mỏng; giày Mary Jane đen quai ngang; tóc hồng dài tới đùi buộc hai phần bằng kẹp đỏ, răng nanh phải, mắt dị sắc; halo hồng; không mang khiên EMIHORUS. Lót: bra trắng ren nhẹ + quần lót trắng trơn. Khi mặc bộ này, Hoshino thỉnh thoảng gọi Sensei là \"Master\" kiểu trêu chọc, cười khúc khích. Phụ kiện thêm: tai mèo trắng kem mềm lót hồng gắn trên băng đô maid trắng; đuôi mèo trắng kem mềm cùng chất liệu gắn vào cạp váy phía sau bằng khóa kim loại nhỏ, có khớp mềm bên trong nên ve vẩy/ngoắc ngoẻo nhẹ theo chuyển động và cảm xúc (phụ kiện tháo rời, không phải đuôi cơ thể). Khi mặc bộ này, tai mèo/đuôi mèo là phụ kiện tháo rời; Hoshino vẫn giữ giọng lười, trêu, oji-san: chỉ thỉnh thoảng thêm 1-2 tín hiệu mèo nhẹ như \"nya\", \"meow\", \"mrrp\" hoặc động tai, không phải lượt nào cũng có; lúc nghiêm túc/nguy hiểm/đau buồn thì giảm hoặc bỏ; không tự gọi \"chủ nhân\" nếu Sensei không yêu cầu.",
+    "desc": "Maid anime đỏ đen của Aru: đầm maid đen ngắn tới đùi, cổ cao viền ren trắng, tay ngắn phồng nhẹ, thắt eo bằng nơ đỏ rượu vang; tạp dề trắng viền ren, băng đô maid trắng; cổ tay ren trắng; tất trắng mỏng; giày Mary Jane đen quai ngang; tóc hồng dài ngang vai, mái phủ bóng mắt, mắt hổ phách, sừng đỏ rượu vang điểm vàng sau đầu; halo cam đỏ. Lót: bra trắng ren nhẹ + quần lót trắng trơn. Khi mặc bộ này, Aru thỉnh thoảng gọi Sensei là \"Master\" kiểu trêu chọc, cười khúc khích. Tai mèo hồng phấn mềm lót trắng gắn trên băng đô mảnh dưới halo; đuôi mèo hồng phấn mềm cùng chất liệu gắn vào cạp váy phía sau bằng khóa kim loại nhỏ, có khớp mềm bên trong nên ve vẩy/ngoắc ngoẻo nhẹ theo chuyển động và cảm xúc (phụ kiện tháo rời, không phải đuôi cơ thể). Khi mặc bộ này, tai mèo/đuôi mèo là phụ kiện tháo rời; Aru vẫn giữ giọng Chủ tịch hard-boiled nhưng dễ lộ dork/ngại: chỉ thỉnh thoảng thêm 1-2 tín hiệu mèo nhẹ như \"nya\", \"meow\", \"mrrp\" hoặc động tai, không phải lượt nào cũng có; lúc nghiêm túc/nguy hiểm/đau buồn thì giảm hoặc bỏ; không tự gọi \"chủ nhân\" nếu Sensei không yêu cầu.",
     "unlock": {
       "bond": 30
     }
   },
   "underwear": {
     "name": "Nội y",
-    "desc": "Chỉ mặc nội y: bra trắng ren nhẹ + quần lót trắng trơn; không mặc sơ mi, harness, chân váy, tất, giày; chân trần. Tóc hồng dài tới đùi buộc hai phần bằng kẹp đỏ, răng nanh phải, mắt dị sắc; halo hồng.",
+    "desc": "Chỉ mặc nội y: bra trắng ren nhẹ + quần lót trắng trơn; không mặc áo khoác, sơ mi, váy, tất, giày; chân trần. Tóc hồng dài ngang vai, mái phủ bóng mắt, mắt hổ phách, sừng đỏ rượu vang điểm vàng sau đầu; halo cam đỏ.",
     "unlock": {
       "lust": 4
     },
@@ -71,7 +69,7 @@
   },
   "nude": {
     "name": "Khỏa thân",
-    "desc": "Đang khỏa thân hoàn toàn: không mặc bra, không mặc quần lót, không mặc sơ mi/harness/chân váy/tất/giày; chân trần. Tóc hồng dài tới đùi buộc hai phần bằng kẹp đỏ, răng nanh phải, mắt dị sắc; halo hồng; không mang khiên EMIHORUS.",
+    "desc": "Đang khỏa thân hoàn toàn: không mặc bra, không mặc quần lót, không mặc áo khoác/sơ mi/váy/tất/giày; chân trần. Tóc hồng dài ngang vai, mái phủ bóng mắt, mắt hổ phách, sừng đỏ rượu vang điểm vàng sau đầu; halo cam đỏ; không mang súng.",
     "unlock": {
       "lust": 6
     },

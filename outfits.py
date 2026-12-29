@@ -1,4 +1,4 @@
-"""Outfit presets + panel cho Hoshino."""
+"""Outfit presets + panel cho Aru."""
 
 import json, re, time, unicodedata, uuid
 from pathlib import Path
@@ -11,7 +11,7 @@ from logger import logger
 
 SETTING_KEY = "outfit:state"
 SCENE_SETTING_KEY = "outfit:scene_state"
-DEFAULT_KEY = "abydos"
+DEFAULT_KEY = "problem_solver"
 MAX_CUSTOM, MAX_NAME, MAX_SELECT = 10, 30, 25
 LOT_LUST_REQUIRED = 4
 LOT_BOND_REQUIRED = 20
@@ -241,8 +241,8 @@ async def apply_scene_outfit_tags(text, channel_id, turn_id=None, apply=True, ui
         if body is not None:
             await set_scene_outfit(channel_id, body, turn_id=turn_id)
             continue
-        # Reset: nếu đang có scene thì đưa scene về Abydos; nếu không có scene
-        # thì đổi luôn preset đã lưu về Abydos để custom cũ (vd. mecha) không quay lại.
+        # Reset: nếu đang có scene thì đưa scene về Problem Solver 68; nếu không có scene
+        # thì đổi luôn preset đã lưu về Problem Solver 68 để custom cũ (vd. mecha) không quay lại.
         if get_scene_outfit(channel_id):
             await set_scene_default(channel_id, turn_id=turn_id)
         elif uid is not None:
@@ -843,7 +843,7 @@ class AIDraftView(discord.ui.View):
             base_outfit = f"{current['label']}: {current['desc']}"
             references = await reference_catalog(self.uid, nsfw)
         err, draft = await outfit_ai.generate_draft(
-            self.idea, bot_name="Hoshino",
+            self.idea, bot_name="Aru",
             base_outfit=base_outfit,
             image_desc=self.image_desc,
             references=references,
@@ -949,7 +949,7 @@ class AIDraftModal(discord.ui.Modal, title="AI tạo preset trang phục"):
                 pass
 
         err, draft = await outfit_ai.generate_draft(
-            idea, bot_name="Hoshino",
+            idea, bot_name="Aru",
             base_outfit=base_outfit,
             image_desc=image_desc,
             references=references,
@@ -1063,7 +1063,7 @@ class AIDraftEditModal(discord.ui.Modal, title="Chỉnh sửa outfit draft"):
             base_outfit = f"{current['label']}: {current['desc']}"
             references = await reference_catalog(self.view.uid, nsfw)
         err, draft = await outfit_ai.generate_draft(
-            self.view.idea, bot_name="Hoshino",
+            self.view.idea, bot_name="Aru",
             base_outfit=base_outfit,
             image_desc=self.view.image_desc,
             references=references,
@@ -1132,7 +1132,7 @@ async def start_ai_draft(message, idea):
             pass
 
     err, draft = await outfit_ai.generate_draft(
-        idea, bot_name="Hoshino",
+        idea, bot_name="Aru",
         base_outfit=f"{base['label']}: {base['desc']}",
         image_desc=image_desc,
         references=await reference_catalog(uid, nsfw),
@@ -1171,7 +1171,7 @@ def _panel_embed(state, lust=0, locks=None, bond=0, channel_id=None):
         if c.get("source") == "inline":
             current_desc += "\n*Đồ tạm chưa lưu. Bấm **Lưu preset** để đặt tên.*"
         current_line = f"**Đang mặc:** {c['label']}\n{current_desc}"
-    e = discord.Embed(title="🎀 Tủ đồ của Hoshino", description=f"{current_line}\n\nChọn preset bên dưới, hoặc thêm/sửa preset tự chọn. Khi nhập thủ công, mô tả từ đầu đến chân: tóc, áo, váy/quần, tất/giày, phụ kiện, màu sắc/chất liệu và lớp lót nếu có; càng chi tiết càng tốt, không chỉ món mới. Một số preset cần Bond/Lust để mở khóa; preset đang khóa chỉ hiện tên và điều kiện.", color=0xE88BB5)
+    e = discord.Embed(title="🎀 Tủ đồ của Aru", description=f"{current_line}\n\nChọn preset bên dưới, hoặc thêm/sửa preset tự chọn. Khi nhập thủ công, mô tả từ đầu đến chân: tóc, áo, váy/quần, tất/giày, phụ kiện, màu sắc/chất liệu và lớp lót nếu có; càng chi tiết càng tốt, không chỉ món mới. Một số preset cần Bond/Lust để mở khóa; preset đang khóa chỉ hiện tên và điều kiện.", color=0x9B2335)
     e.set_footer(text=f"Preset tự chọn: {len(state.get('custom', []))}/{MAX_CUSTOM}")
     return e
 
@@ -1432,4 +1432,4 @@ async def handle(message, arg):
         if getattr(message, "channel", None) is not None:
             await reset_scene_outfit(message.channel.id)
         await message.channel.send(_outfit_status(item["name"], item["desc"])); return
-    await message.channel.send("Không rõ preset. Dùng '!outfit' để mở tủ đồ, hoặc '!outfit set <mô tả từ đầu đến chân: tóc, áo, váy/quần, tất/giày, phụ kiện, màu/chất liệu, lót>' để mặc đồ tự chọn.")
+    await message.channel.send(f"Không rõ preset. Dùng '{config.BOT_PREFIX} outfit' để mở tủ đồ, hoặc '{config.BOT_PREFIX} outfit set <mô tả từ đầu đến chân: tóc, áo, váy/quần, tất/giày, phụ kiện, màu/chất liệu, lót>' để mặc đồ tự chọn.")

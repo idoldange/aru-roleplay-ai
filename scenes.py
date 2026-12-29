@@ -439,7 +439,7 @@ class SceneSelect(discord.ui.Select):
 
 def _bot_name():
     user = getattr(bot, "user", None)
-    return getattr(user, "display_name", None) or getattr(user, "name", None) or "Hina"
+    return getattr(user, "display_name", None) or getattr(user, "name", None) or "Aru"
 
 
 async def _channel_nsfw_from_it(it):
@@ -937,7 +937,7 @@ async def start_ai_draft(message, idea):
         await message.channel.send(
             f"Dùng: `{config.BOT_PREFIX} scene ai <ý tưởng>` (có thể đính kèm ảnh). "
             "AI có web search/fetch (Jina) và đọc được cả preset custom của bạn; "
-            "VD: `!scene ai quán cà phê mưa tối, đèn vàng`."
+            f"VD: `{config.BOT_PREFIX} scene ai quán cà phê mưa tối, đèn vàng`."
         )
         return
     ok, wait = _ai_cooldown(uid)

@@ -60,7 +60,7 @@ def _watch_supervisor() -> None:
 
 
 async def main():
-    logger.info("=== Khởi động Hoshino Bot === LOG_LEVEL=%s LOG_DIR=%s", config.LOG_LEVEL, os.path.abspath(config.LOG_DIR))
+    logger.info("=== Khởi động Aru Bot === LOG_LEVEL=%s LOG_DIR=%s", config.LOG_LEVEL, os.path.abspath(config.LOG_DIR))
     loop = asyncio.get_running_loop()
 
     # Ctrl+C/SIGTERM hoặc HTTP control -> đặt event để kịp gửi thông báo trước khi đóng bot.
@@ -166,4 +166,4 @@ if __name__ == "__main__":
             logger.exception("Bot crash ngoài ý muốn, thoát chương trình.")
             raise
         finally:
-            logger.info("=== Hoshino Bot đã dừng ===")
+            logger.info("=== Aru Bot đã dừng ===")

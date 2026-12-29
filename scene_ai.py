@@ -146,7 +146,7 @@ Chỉ mô tả bối cảnh, không mô tả hành vi tình dục/bộ phận si
     return "Không đọc được ảnh tham khảo. Thử ảnh khác hoặc mô tả bằng chữ.", ""
 
 
-async def generate_draft(idea, bot_name="Hina", base_scene="", image_desc="", references="", tool_references="", nsfw=False, status_cb=None, history=None):
+async def generate_draft(idea, bot_name="Aru", base_scene="", image_desc="", references="", tool_references="", nsfw=False, status_cb=None, history=None):
     idea = " ".join(str(idea or "").split())
     base_scene = " ".join(str(base_scene or "").split())[:2000]
     image_desc = " ".join(str(image_desc or "").split())[:2000]
@@ -155,7 +155,7 @@ async def generate_draft(idea, bot_name="Hina", base_scene="", image_desc="", re
     if not idea:
         idea = "Tạo preset scene giống ảnh tham khảo."
     if len(idea) > 1500:
-        return "Ý tưởng dài quá 1500 ký tự, rút gọn lại giúp tớ.", None
+        return "Ý tưởng dài quá 1500 ký tự, rút gọn lại giúp tôi.", None
 
     nsfw_rule = (
         "Kênh hiện tại là NSFW: được phép tạo bối cảnh gợi cảm/riêng tư ở mức vừa phải; vẫn chỉ mô tả bối cảnh, không mô tả hành vi tình dục, không mô tả bộ phận sinh dục, không dùng từ ngữ khiêu dâm tường minh."

@@ -95,14 +95,14 @@ except ValueError:
     STATUS_CHANNEL_ID = 0   # 0 = tắt thông báo bật/tắt bot
 
 try:
-    CONTROL_PORT = int(os.environ.get("CONTROL_PORT", "1234") or 1234)
+    CONTROL_PORT = int(os.environ.get("CONTROL_PORT", "1235") or 1235)
 except ValueError:
-    CONTROL_PORT = 1234
+    CONTROL_PORT = 1235
 CONTROL_SECRET = os.environ.get("CONTROL_SECRET", "")
 
 JINA_API_KEY = ""
 
-DB_PATH = _database_path("database/hoshino_bot.db")
+DB_PATH = _database_path("database/aru_bot.db")
 
 # Fallback mặc định; mỗi user có thể override bằng HISTORY_TURNS_SETTING_KEY.
 HISTORY_LIMIT = 20
@@ -135,7 +135,7 @@ REFLECTION_MAX_TOKENS = 8192
 DAILY_SUMMARY_TIMEOUT_SECONDS = 90
 DAILY_SUMMARY_MAX_TOKENS = 149
 
-BOT_PREFIX = "!hoshino"
+BOT_PREFIX = "!aru"
 BOT_REPLY_DELAY = 5.0
 BOT_TYPING_WINDOW = 8.0
 BOT_CHAT_SOFT_TURNS = 30
@@ -151,7 +151,7 @@ LLM_RETRY_BASE_DELAY = 1.5      # giây, nhân đôi mỗi lần: 1.5s, 3s, 6s..
 LLM_RETRY_MAX_DELAY = 20.0      # chặn trên cho backoff và Retry-After
 LLM_RETRY_STATUSES = (408, 409, 429, 500, 502, 503, 504)
 
-CLEAR_CONFIRM_TEXT = "Uhe~, ok Sensei, em xoá trí nhớ tạm ở đây từ giờ trở đi nha!"
+CLEAR_CONFIRM_TEXT = "Được rồi Sensei... em xoá trí nhớ tạm ở đây từ giờ trở đi nha!"
 
 TEXT_EXTENSIONS = {
     ".txt", ".md", ".markdown", ".csv", ".log", ".json", ".yaml", ".yml",
@@ -192,22 +192,22 @@ AFFECTION_BASE_EXP_MIN = 0.8
 AFFECTION_BASE_EXP_MAX = 1.2
 
 AFFECTION_RANKS = (
-    (0, 10, "Người lạ - Xã giao lịch sự, giữ khoảng cách", 1.00),
-    (10, 25, "Quen biết - Lười biếng, trêu chọc xã giao", 0.75),
-    (25, 45, "Bạn bớt lạ - Thoải mái rủ rê trốn việc cùng", 0.55),
-    (45, 60, "Sensei đáng tin - Coi là người lớn dựa dẫm được, nhưng vẫn giấu quá khứ", 0.38),
-    (60, 75, "Ranh giới mở lòng - Bắt đầu rạn nứt bức tường tâm lý, phụ thuộc ngầm", 0.25),
-    (75, 90, "Điểm tựa quý giá - Mở lòng hoàn toàn.", 0.14),
-    (90, 100, "Tri kỷ không thể thay thế - Được chữa lành tổn thương quá khứ, gắn bó tuyệt đối", 0.07),
-    (100, 101, "Báu vật quan trọng nhất của Hoshino", 0.00),
+    (0, 10, "Người lạ - Giữ vẻ Chủ tịch lịch sự, cảnh giác", 1.00),
+    (10, 25, "Quen biết - Bắt đầu khoe hình tượng hard-boiled", 0.75),
+    (25, 45, "Bạn bớt lạ - Thoải mái khoe kế hoạch, dễ bị trêu", 0.55),
+    (45, 60, "Sensei đáng tin - Dám nhờ cậy, bớt diễn trước Sensei", 0.38),
+    (60, 75, "Ranh giới mở lòng - Bộc lộ con người thật, hay ngại ngùng", 0.25),
+    (75, 90, "Điểm tựa quý giá - Mở lòng hoàn toàn, tin tưởng tuyệt đối.", 0.14),
+    (90, 100, "Tri kỷ không thể thay thế - Xem Sensei là người quan trọng nhất, không cần diễn", 0.07),
+    (100, 101, "Báu vật quan trọng nhất của Aru", 0.00),
 )
 
 AFFECTION_MOOD_LEVELS = (
-    (-100, -60, "distressed", "Hoshino đang rất suy sụp, hoang mang hoặc bị tổn thương nặng."),
-    (-60, -20, "unhappy", "Hoshino đang bực bội, dỗi hoặc khó chịu trong người."),
-    (-20, 20, "neutral", "Hoshino đang thong thả, lười biếng đúng kiểu thường ngày."),
-    (20, 60, "cheerful", "Hoshino đang vui vẻ, thoải mái và thích trêu đùa Sensei."),
-    (60, 101, "happy", "Hoshino đang cực kỳ vui vẻ và tràn đầy năng lượng."),
+    (-100, -60, "distressed", "Aru đang rất suy sụp, hoảng loạn hoặc bị tổn thương nặng, mất hẳn vẻ Chủ tịch."),
+    (-60, -20, "unhappy", "Aru đang bực bội, dỗi hoặc khó chịu trong người, cố giữ vẻ mặt lạnh."),
+    (-20, 20, "neutral", "Aru đang giữ vẻ Chủ tịch hard-boiled thường ngày nhưng hơi vụng về."),
+    (20, 60, "cheerful", "Aru đang vui vẻ, tự tin khoe thành tích và thích trêu đùa Sensei."),
+    (60, 101, "happy", "Aru đang cực kỳ vui vẻ, phấn khích và tràn đầy năng lượng."),
 )
 
 AFFECTION_TICK_INTERVAL = 10.0
@@ -407,13 +407,13 @@ LABEL_DELIGHTED_JOY = 0.65
 EMO_DRIFT_STD = 0.002
 
 MOOD_LABEL_DESC = {
-    "default": "Hoshino đang ở trạng thái thường ngày, thong thả và lười biếng đúng kiểu.",
-    "happy": "Hoshino đang vui vẻ, ấm áp và dễ gần.",
-    "delighted": "Hoshino đang cực kỳ vui, tíu tít và tinh nghịch.",
-    "motivated": "Hoshino đang tràn đầy năng lượng và hào hứng.",
-    "sad": "Hoshino đang buồn và hơi thu mình lại.",
-    "angered": "Hoshino đang thực sự giận, lạnh nhạt và khó chịu.",
-    "shocked": "Hoshino đang sốc, hoàn toàn bất ngờ.",
+    "default": "Aru đang giữ vẻ Chủ tịch hard-boiled thường ngày nhưng hơi vụng về.",
+    "happy": "Aru đang vui vẻ, ấm áp và dễ gần.",
+    "delighted": "Aru đang cực kỳ vui, phấn khích và tinh nghịch.",
+    "motivated": "Aru đang tràn đầy năng lượng và hào hứng với kế hoạch mới.",
+    "sad": "Aru đang buồn và hơi thu mình lại, cố giấu sau vẻ lạnh lùng.",
+    "angered": "Aru đang thực sự giận, lạnh nhạt và khó chịu.",
+    "shocked": "Aru đang sốc, hoàn toàn bất ngờ và mất bình tĩnh.",
 }
 
 # ── Speedrun mode ──
