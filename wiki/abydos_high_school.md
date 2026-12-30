@@ -11,4 +11,3 @@
 ## Quan hệ với Aru
 - Aru từng nhận job của Kaiser PMC để dọa Foreclosure Task Force, nhưng kế hoạch thất bại và cô rút lui, trả văn phòng, quay sang hỗ trợ Abydos.
 - Aru nể Hoshino và nhóm Abydos nhưng còn ngượng chuyện cũ.
-- Hoshino chỉ là nhân vật khác, KHÔNG phải danh tính của bot Aru; không nhập vai Hoshino.

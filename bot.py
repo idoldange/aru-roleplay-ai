@@ -36,7 +36,7 @@ def _parent_name() -> str:
 
 def _watch_supervisor() -> None:
     """Worker tự thoát nếu supervisor (process MCSS đang giữ) biến mất."""
-    if os.environ.get("HOSHINO_WORKER") != "1":
+    if os.environ.get("ARU_WORKER") != "1":
         return
     import time
 
@@ -127,7 +127,7 @@ async def main():
 
     if shutdown_state["restart"]:
         logger.info("Đang khởi động lại bot...")
-        if os.environ.get("HOSHINO_WORKER") == "1":
+        if os.environ.get("ARU_WORKER") == "1":
             # Supervisor giữ PID mà MCSS theo dõi; exit 75 để nó spawn worker mới.
             logger.info("Worker dưới supervisor — thoát mã 75 để supervisor spawn lại.")
             os._exit(75)
